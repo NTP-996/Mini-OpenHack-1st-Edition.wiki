@@ -24,30 +24,34 @@ Built on nearly the same codebase as Polkadot, [Kusama](https://kusama.network/u
 
 ### Join our community
 
+* Join the [OpenGuild](https://discord.gg/GVP6tbG3) developer community on Discord
 * Join the developer community on the [Substrate StackExchange](https://substrate.stackexchange.com/)
 * Join the [Polkadot Community Discord](https://discord.gg/Vc8V2nMmgP) server and participate in hackathon dedicated channel
-* Join the [OpenGuild](https://discord.gg/GVP6tbG3) developer community on Discord
 
 ## LEARNING MATERIALS FOR HACKATHON PARTICIPANTS
 
-Get started with [Polkadot Pathways](https://pathways.polkadot.network/join/na-hackathon)
-To simplify your onboarding experience we designed an amazing learning and building journey in [Polkadot Pathways](https://pathways.polkadot.network/join/na-hackathon). Spicing things up, you can gather points for each completed challenge and compete for some awesome Polkadot swag!
+### Get started with [Polkadot Development Roadmap](https://roadmap.sh/r?id=659a4664ae22c12523369370)
+To simplify your onboarding experience we designed an amazing learning and building journey in [Polkadot Development Roadmap](https://roadmap.sh/r?id=659a4664ae22c12523369370)
 
-The challenges are mostly based on the [Polkadot Wiki](https://wiki.polkadot.network/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) and the [Substrate Knowledge Map for Hackathon Participants](https://github.com/substrate-developer-hub/hackathon-knowledge-map). Please reach out to our team members if you don't see the Learn, Build, and Polkadot Hackathon: North America channels after joining.
+You can also check out the [Polkadot Wiki](https://wiki.polkadot.network/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) and the [Substrate Knowledge Map for Hackathon Participants](https://github.com/substrate-developer-hub/hackathon-knowledge-map). Please reach out to OpenGuild's team members if you have any questions.
 
-Technical Support
-Reach out to the Polkadot support engineers on the [Polkadot Community Discord Channel](https://discord.gg/Vc8V2nMmgP). 
-For commonly asked questions, you can also take a look at [Substrate StackExchange](https://substrate.stackexchange.com/). You can ask here as well, but please make sure to follow the [guidelines](https://substrate.stackexchange.com/help/how-to-ask). 
-Take part in [the hackathon office hours](https://calendar.google.com/calendar/u/0?cid=Y19wYWhldWUwbzlkaW5xMzg2YmExZXJrZDNjOEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t).
-Attend [hackathon workshops](https://calendar.google.com/calendar/u/0?cid=Y19wYWhldWUwbzlkaW5xMzg2YmExZXJrZDNjOEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t).
-Documentation
-[Official Devhub Documentation](https://docs.substrate.io/v3/getting-started/overview/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - The entry point for learning about Substrate, including conceptual and reference material.
-[Tutorials](https://docs.substrate.io/tutorials/v3/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Hands-on tutorials to learn everything needed to start building your own Substrate blockchain.
-[How-to Guides](https://docs.substrate.io/how-to-guides/v3/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Step-by-step implementation guides of common patterns when developing with Substrate.
-[Rustdocs](https://paritytech.github.io/substrate/) - API reference documentation.
-[Polkadot Wiki](https://wiki.polkadot.network/docs/getting-started?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Polkadot’s official documentation portal, covering everything you need to know about building and interacting with Polkadot.
-[Kusama Guide](https://guide.kusama.network/docs/kusama-getting-started?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Everything you need to know about building and interacting with the Kusama Network.
-Primary GitHub Repositories
-[Substrate](https://github.com/paritytech/substrate)
-[Polkadot](https://github.com/paritytech/polkadot)
+### Technical Support
+* Reach out the the OpenGuild support engineers on the [OpenGuild Community Discord Channel](https://discord.gg/GVP6tbG3)
+* Reach out to the Polkadot support engineers on the [Polkadot Community Discord Channel](https://discord.gg/Vc8V2nMmgP). 
+* For commonly asked questions, you can also take a look at [Substrate StackExchange](https://substrate.stackexchange.com/). You can ask here as well, but please make sure to follow the [guidelines](https://substrate.stackexchange.com/help/how-to-ask). 
+* Take part in OpenGuild's office hours.
+* Attend OpenGuild's workshops.
+
+### Documentation
+* [Official Devhub Documentation](https://docs.substrate.io/v3/getting-started/overview/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - The entry point for learning about Substrate, including conceptual and reference material.
+* [Tutorials](https://docs.substrate.io/tutorials/v3/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Hands-on tutorials to learn everything needed to start building your own Substrate blockchain.
+* [How-to Guides](https://docs.substrate.io/how-to-guides/v3/?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Step-by-step implementation guides of common patterns when developing with Substrate.
+* [Rustdocs](https://paritytech.github.io/substrate/) - API reference documentation.
+* [Polkadot Wiki](https://wiki.polkadot.network/docs/getting-started?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Polkadot’s official documentation portal, covering everything you need to know about building and interacting with Polkadot.
+* [Kusama Guide](https://guide.kusama.network/docs/kusama-getting-started?utm_source=devpost&utm_medium=referral&utm_campaign=hackathon%20north%20america&utm_content=technical%20resources) - Everything you need to know about building and interacting with the Kusama Network.
+
+### Primary GitHub Repositories
+
+* [Substrate](https://github.com/paritytech/substrate)
+* [Polkadot](https://github.com/paritytech/polkadot)
 
