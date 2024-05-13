@@ -113,3 +113,11 @@ Important and useful tooling can be found in the [Substrate Documentation, locat
 
 **FYI. All of our ecosystem teams have a channel open for support on our Discord.**
 
+### Phala Network
+
+* Phala Network [Developer Documentation](https://wiki.phala.network/en-us/build/developer/intro/)
+* Phala [Wiki](https://wiki.phala.network/)
+* [The tutorial](https://wiki.phala.network/en-us/build/developer/fat-contract-tutorial/)
+* Phala Network [core blockchain repo](https://github.com/Phala-Network/phala-blockchain)
+* [Frontend UI repo](https://github.com/Phala-Network/js-sdk)
+* Phala on [Discord](https://discord.com/invite/myBmQu5) - Welcome to join #dev and #hackathon channels on their Discord server if you have any questions.
