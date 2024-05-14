@@ -121,3 +121,21 @@ Important and useful tooling can be found in the [Substrate Documentation, locat
 * Phala Network [core blockchain repo](https://github.com/Phala-Network/phala-blockchain)
 * [Frontend UI repo](https://github.com/Phala-Network/js-sdk)
 * Phala on [Discord](https://discord.com/invite/myBmQu5) - Welcome to join #dev and #hackathon channels on their Discord server if you have any questions.
+
+### Tanssi Network
+
+* Tanssi Network [Developer Documentation](https://apps.tanssi.network/)
+* Tanssi Network on [Discord](https://discord.gg/kuyPhew2KB)
+* [How to Deploy a ContainerChain on the Tanssi Dancebox Testnet](https://www.youtube.com/watch?v=Ovasc7uAXpk)
+* Newsletter - Sign up for [newsletter](https://www.tanssi.network/newsletter) to learn more about Tanssi
+* Telegram - general information and other non-technical topics can be discussed in [Telegram group](https://t.me/tanssiofficial)
+* Twitter - follow on Twitter for regular updates: [@TanssiNetwork](https://twitter.com/TanssiNetwork)
+* [Tanssi Tools](https://github.com/moondance-labs/tanssi-tools)
+
+### Unique Network
+
+* Unique Network on [Github](https://github.com/UniqueNetwork)
+* Unique Network [Developer Documentation](https://docs.unique.network/)
+* Unique Network on [Discord](https://discord.com/invite/uniquenetwork)
+* Unique Network [Tutorial](https://docs.unique.network/tutorials)
+* Unique Network [SDK](https://docs.unique.network/build/sdk/getting-started.html)
